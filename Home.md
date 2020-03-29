@@ -1,1 +1,1 @@
-Welcome to the slashdot_dev_docs wiki!
+Welcome to the Slashdot Labs Limited wiki.
